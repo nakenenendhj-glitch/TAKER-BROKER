@@ -1,0 +1,6 @@
+MONGODB_URI=mongodb+srv://michaellynxx596_db_user:<db_password>@cluster0.pzsauny.mongodb.net/mydatabase?retryWrites=true&w=majority
+
+SESSION_SECRET=9f7c2e5a8b1d4f6c0e3a9b7d2f5c8e1a6b4d9f2c7a5e0b3d8c1f6a9e4b2d7c5
+
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=405678
